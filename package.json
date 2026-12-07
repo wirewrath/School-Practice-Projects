@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "init": "^0.1.2"
+  },
+  "devDependencies": {
+    "eslint": "^10.16.0"
+  }
+}
